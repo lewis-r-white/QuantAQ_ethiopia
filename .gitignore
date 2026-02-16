@@ -1,0 +1,49 @@
+# Local data + outputs
+data/
+plots/
+presentation_plots/
+
+# RStudio / R session files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Big analysis outputs
+*.html
+*.pdf
+
+# Common large data formats
+*.rds
+*.csv
+*.parquet
+*.npy
+*.json
+*.shp
+*.dbf
+*.shx
+*.sbn
+*.sbx
+
+# Don’t version large archive data
+archive/data_archive/
+archive/archive_reports/
+
+# RStudio noise
+.Rproj.user/
+.Rhistory
+
+# Outputs + local data
+data/
+plots/
+presentation_plots/
+archive/data_archive/
+
+# RStudio / local session noise
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Rendered reports
+*.html
